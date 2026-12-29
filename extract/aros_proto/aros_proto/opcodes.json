@@ -1,0 +1,4065 @@
+{
+ "1": {
+  "id": 1,
+  "group": "b",
+  "field": "f16577a",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": "HELLO / login handshake (lihat bagian 5)",
+  "senders": [
+   {
+    "method": "channelActive(io.netty.channel.ChannelHandlerContext channelHandlerContext)",
+    "file": "com/bitgate/curseofaros/net/a.java",
+    "line": 99,
+    "writes": [
+     "str",
+     "i32",
+     "str",
+     "str",
+     "i8",
+     "str",
+     "str",
+     "str",
+     "i8",
+     "i8",
+     "str",
+     "i8",
+     "i32",
+     "i32",
+     "i8",
+     "i8",
+     "i32",
+     "bytes",
+     "i16",
+     "str",
+     "bool",
+     "str",
+     "i8",
+     "i8",
+     "str"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "id": 2,
+  "group": "b",
+  "field": "f16578b",
+  "dir": "S2C",
+  "handler": "e0",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "str",
+   "vec2",
+   "i32",
+   "i32",
+   "i32",
+   "bool",
+   "str"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": "LOGIN_OK + seed ISAAC (lihat bagian 6)",
+  "senders": []
+ },
+ "3": {
+  "id": 3,
+  "group": "b",
+  "field": "f16579c",
+  "dir": "S2C",
+  "handler": "l0",
+  "quiet": false,
+  "fields": [
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "4": {
+  "id": 4,
+  "group": "b",
+  "field": "f16580d",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "d0()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 414,
+    "writes": [
+     "i64"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "id": 5,
+  "group": "b",
+  "field": "f16581e",
+  "dir": "S2C",
+  "handler": "h3",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "6": {
+  "id": 6,
+  "group": "b",
+  "field": "f16582f",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "f0(java.lang.String str, java.lang.String str2)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 429,
+    "writes": [
+     "str",
+     "str"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "id": 7,
+  "group": "b",
+  "field": "f16583g",
+  "dir": "S2C",
+  "handler": "z3",
+  "quiet": false,
+  "fields": [
+   "i16"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "8": {
+  "id": 8,
+  "group": "b",
+  "field": "f16584h",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": "CLAIM_DAILY_REWARD (tanpa payload; klien juga mengirim event analytics claim_daily_reward)",
+  "senders": [
+   {
+    "method": "J()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 233,
+    "writes": []
+   }
+  ]
+ },
+ "9": {
+  "id": 9,
+  "group": "b",
+  "field": "f16585i",
+  "dir": "S2C",
+  "handler": "x0",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "u16",
+   "u16",
+   "u8"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "10": {
+  "id": 10,
+  "group": "b",
+  "field": "f16586j",
+  "dir": "S2C",
+  "handler": "y0",
+  "quiet": false,
+  "fields": [
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "11": {
+  "id": 11,
+  "group": "b",
+  "field": "f16587k",
+  "dir": "S2C",
+  "handler": "o1",
+  "quiet": false,
+  "fields": [
+   "str",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "12": {
+  "id": 12,
+  "group": "b",
+  "field": "f16588l",
+  "dir": "S2C",
+  "handler": "d0",
+  "quiet": false,
+  "fields": [
+   "str",
+   "u8",
+   "i16"
+  ],
+  "notes": [
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": "MESSAGE_OR_REDIRECT: string pesan; jika ada byte bernilai 1 lalu i16 world id, klien menyambung ulang ke world itu (host/port dari config); selain itu pesan ditampilkan di menu utama",
+  "senders": []
+ },
+ "13": {
+  "id": 13,
+  "group": "b",
+  "field": "f16589m",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "W(int i6, java.lang.String[] strArr)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 361,
+    "writes": [
+     "i8",
+     "i8",
+     "str"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "id": 14,
+  "group": "b",
+  "field": "f16590n",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "n(int i6, java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 534,
+    "writes": [
+     "i8",
+     "str"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "id": 15,
+  "group": "b",
+  "field": "f16591o",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "E0(java.lang.String str, java.lang.String str2)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 172,
+    "writes": [
+     "str",
+     "str"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "id": 16,
+  "group": "b",
+  "field": "f16592p",
+  "dir": "S2C",
+  "handler": "h",
+  "quiet": false,
+  "fields": [
+   "str",
+   "u8",
+   "str",
+   "u8",
+   "i32",
+   "i64",
+   "str",
+   "f32",
+   "f64",
+   "bool"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "17": {
+  "id": 17,
+  "group": "b",
+  "field": "f16593q",
+  "dir": "S2C",
+  "handler": "q",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "18": {
+  "id": 18,
+  "group": "b",
+  "field": "f16594r",
+  "dir": "S2C",
+  "handler": "b0",
+  "quiet": false,
+  "fields": [
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "100": {
+  "id": 100,
+  "group": "g",
+  "field": "f16651a",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": "POSITION (float x, float y; hanya dikirim jika bergeser melebihi ambang di net.g)",
+  "senders": [
+   {
+    "method": "K0(float f6, float f7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 258,
+    "writes": [
+     "f32",
+     "f32"
+    ]
+   }
+  ]
+ },
+ "101": {
+  "id": 101,
+  "group": "g",
+  "field": "f16652b",
+  "dir": "S2C",
+  "handler": "a4",
+  "quiet": false,
+  "fields": [
+   "i8",
+   "i32",
+   "f32",
+   "f32",
+   "i32",
+   "bool",
+   "u8",
+   "u8",
+   "u8",
+   "f32",
+   "f32",
+   "u8",
+   "i32",
+   "i32",
+   "i32",
+   "i32",
+   "u8",
+   "u8",
+   "i16",
+   "str",
+   "bool",
+   "u8",
+   "u8",
+   "i24",
+   "i24",
+   "u16",
+   "u16",
+   "bool",
+   "u16",
+   "u8",
+   "i32",
+   "u8",
+   "f32",
+   "u16",
+   "u16"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "102": {
+  "id": 102,
+  "group": "g",
+  "field": "f16653c",
+  "dir": "S2C",
+  "handler": "a0",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "f32",
+   "f32",
+   "i16"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "103": {
+  "id": 103,
+  "group": "g",
+  "field": "f16654d",
+  "dir": "S2C",
+  "handler": "f0",
+  "quiet": false,
+  "fields": [
+   "i8",
+   "i32",
+   "u16",
+   "f32",
+   "f32",
+   "i32",
+   "bool",
+   "u8",
+   "f32",
+   "f32",
+   "u8",
+   "i32",
+   "i32",
+   "i32",
+   "i32",
+   "u8",
+   "u16",
+   "i8",
+   "str",
+   "u8",
+   "u8"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "104": {
+  "id": 104,
+  "group": "g",
+  "field": "f16655e",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": "dua byte (nilai di net.g.D0(int,int))",
+  "senders": [
+   {
+    "method": "D0(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 161,
+    "writes": [
+     "i8",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "105": {
+  "id": 105,
+  "group": "g",
+  "field": "f16656f",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": "MOVE_DIRECTION (1 byte = MoveDirection.id: NORTH=0, EAST=1, SOUTH=2, WEST=3)",
+  "senders": [
+   {
+    "method": "J0(com.bitgate.curseofaros.net.MoveDirection moveDirection)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 239,
+    "writes": [
+     "i8"
+    ]
+   }
+  ]
+ },
+ "106": {
+  "id": 106,
+  "group": "g",
+  "field": "f16657g",
+  "dir": "S2C",
+  "handler": "y1",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "u8",
+   "f32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "107": {
+  "id": 107,
+  "group": "g",
+  "field": "f16658h",
+  "dir": "S2C",
+  "handler": "w1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u16",
+   "u16",
+   "u16",
+   "u16",
+   "i32",
+   "u16"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "200": {
+  "id": 200,
+  "group": "c",
+  "field": "f16595a",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "y(float f6, float f7, float f8, float f9, com.bitgate.curseofaros.net.MoveDirection moveDirection, long j5)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 663,
+    "writes": [
+     "f32",
+     "f32",
+     "i8",
+     "f32",
+     "f32",
+     "i64"
+    ]
+   }
+  ]
+ },
+ "201": {
+  "id": 201,
+  "group": "c",
+  "field": "f16596b",
+  "dir": "S2C",
+  "handler": "d",
+  "quiet": true,
+  "fields": [
+   "i8",
+   "i32",
+   "bool",
+   "i8",
+   "i32",
+   "i32",
+   "u8"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "202": {
+  "id": 202,
+  "group": "c",
+  "field": "f16597c",
+  "dir": "S2C",
+  "handler": "u",
+  "quiet": true,
+  "fields": [
+   "i8",
+   "i32",
+   "bool",
+   "i16",
+   "u8"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "203": {
+  "id": 203,
+  "group": "c",
+  "field": "f16598d",
+  "dir": "S2C",
+  "handler": "r0",
+  "quiet": false,
+  "fields": [
+   "u8"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "204": {
+  "id": 204,
+  "group": "c",
+  "field": "f16599e",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "r(float f6, float f7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 578,
+    "writes": [
+     "f32",
+     "f32"
+    ]
+   }
+  ]
+ },
+ "205": {
+  "id": 205,
+  "group": "c",
+  "field": "f16600f",
+  "dir": "S2C",
+  "handler": "k",
+  "quiet": true,
+  "fields": [
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "206": {
+  "id": 206,
+  "group": "c",
+  "field": "f16601g",
+  "dir": "S2C",
+  "handler": "i3",
+  "quiet": false,
+  "fields": [
+   "f32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "207": {
+  "id": 207,
+  "group": "c",
+  "field": "f16602h",
+  "dir": "S2C",
+  "handler": "t",
+  "quiet": true,
+  "fields": [
+   "i8",
+   "i8",
+   "i32",
+   "i16"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "300": {
+  "id": 300,
+  "group": "i",
+  "field": "f16685a",
+  "dir": "S2C",
+  "handler": "t3",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "i32",
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "301": {
+  "id": 301,
+  "group": "i",
+  "field": "f16686b",
+  "dir": "S2C",
+  "handler": "x3",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "i32",
+   "i32",
+   "i32",
+   "f32",
+   "u8",
+   "u8",
+   "u16",
+   "u16",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "u8",
+   "u8",
+   "u8",
+   "u8",
+   "u8",
+   "u8",
+   "f32",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "f32",
+   "u8",
+   "u8",
+   "i64",
+   "u8",
+   "f32"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "302": {
+  "id": 302,
+  "group": "i",
+  "field": "f16687c",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "303": {
+  "id": 303,
+  "group": "i",
+  "field": "f16688d",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "j0()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 494,
+    "writes": []
+   }
+  ]
+ },
+ "304": {
+  "id": 304,
+  "group": "i",
+  "field": "f16689e",
+  "dir": "S2C",
+  "handler": "x1",
+  "quiet": false,
+  "fields": [
+   "i24",
+   "i8",
+   "i24"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "305": {
+  "id": 305,
+  "group": "i",
+  "field": "f16690f",
+  "dir": "S2C",
+  "handler": "u3",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "u16",
+   "u16",
+   "u8"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "306": {
+  "id": 306,
+  "group": "i",
+  "field": "f16691g",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "r0(int i6, int i7, int i8, int i9, int i10, int i11, int i12, int i13)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 584,
+    "writes": [
+     "i16",
+     "i16",
+     "i8",
+     "i8",
+     "i8",
+     "i8",
+     "i8",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "400": {
+  "id": 400,
+  "group": "k",
+  "field": "f16718a",
+  "dir": "S2C",
+  "handler": "n",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "i32",
+   "u8",
+   "bool",
+   "u16"
+  ],
+  "notes": [
+   "contains loop"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "401": {
+  "id": 401,
+  "group": "k",
+  "field": "f16719b",
+  "dir": "S2C",
+  "handler": "b2",
+  "quiet": false,
+  "fields": [
+   "i64",
+   "i16",
+   "i64",
+   "i32",
+   "i32",
+   "f32",
+   "bool",
+   "bool",
+   "i16",
+   "u8"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "402": {
+  "id": 402,
+  "group": "k",
+  "field": "f16720c",
+  "dir": "S2C",
+  "handler": "p",
+  "quiet": false,
+  "fields": [
+   "i64"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "403": {
+  "id": 403,
+  "group": "k",
+  "field": "f16721d",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "s0(long j5, boolean z5)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 596,
+    "writes": [
+     "i64",
+     "bool"
+    ]
+   }
+  ]
+ },
+ "404": {
+  "id": 404,
+  "group": "k",
+  "field": "f16722e",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "T(int i6, int i7, int i8)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 343,
+    "writes": [
+     "i16",
+     "i16",
+     "i16"
+    ]
+   }
+  ]
+ },
+ "405": {
+  "id": 405,
+  "group": "k",
+  "field": "f16723f",
+  "dir": "S2C",
+  "handler": "f3",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "u16",
+   "u16"
+  ],
+  "notes": [
+   "contains loop"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "406": {
+  "id": 406,
+  "group": "k",
+  "field": "f16724g",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "S(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 337,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "407": {
+  "id": 407,
+  "group": "k",
+  "field": "f16725h",
+  "dir": "S2C",
+  "handler": "l",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i8",
+   "u16",
+   "u16",
+   "i16"
+  ],
+  "notes": [
+   "contains loop"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "408": {
+  "id": 408,
+  "group": "k",
+  "field": "f16726i",
+  "dir": "S2C",
+  "handler": "w0",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "u16",
+   "u16",
+   "u16",
+   "u16",
+   "i32",
+   "u8",
+   "u8",
+   "u8",
+   "bool",
+   "u16",
+   "u16",
+   "u16"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "409": {
+  "id": 409,
+  "group": "k",
+  "field": "f16727j",
+  "dir": "S2C",
+  "handler": "j0",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "str",
+   "i8",
+   "i8"
+  ],
+  "notes": [
+   "contains loop",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "410": {
+  "id": 410,
+  "group": "k",
+  "field": "f16728k",
+  "dir": "S2C",
+  "handler": "j1",
+  "quiet": false,
+  "fields": [
+   "str",
+   "str",
+   "i16",
+   "u16",
+   "i32",
+   "i32",
+   "i32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "411": {
+  "id": 411,
+  "group": "k",
+  "field": "f16729l",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "m0(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 527,
+    "writes": [
+     "i8",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "412": {
+  "id": 412,
+  "group": "k",
+  "field": "f16730m",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "u(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 613,
+    "writes": [
+     "i8",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "413": {
+  "id": 413,
+  "group": "k",
+  "field": "f16731n",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "p0(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 561,
+    "writes": [
+     "i8",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "414": {
+  "id": 414,
+  "group": "k",
+  "field": "f16732o",
+  "dir": "S2C",
+  "handler": "u1",
+  "quiet": true,
+  "fields": [
+   "i32",
+   "i32",
+   "bool",
+   "i8",
+   "u16",
+   "u16",
+   "i32",
+   "u16"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "415": {
+  "id": 415,
+  "group": "k",
+  "field": "f16733p",
+  "dir": "S2C",
+  "handler": "c2",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "f32",
+   "f32",
+   "f32",
+   "f32",
+   "f32",
+   "f32",
+   "i32"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "416": {
+  "id": 416,
+  "group": "k",
+  "field": "f16734q",
+  "dir": "S2C",
+  "handler": "d2",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "f32",
+   "f32",
+   "f32",
+   "bool",
+   "bool",
+   "f32"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "417": {
+  "id": 417,
+  "group": "k",
+  "field": "f16735r",
+  "dir": "C2S",
+  "handler": "o0",
+  "quiet": false,
+  "fields": [
+   "i64",
+   "i64"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "418": {
+  "id": 418,
+  "group": "k",
+  "field": "f16736s",
+  "dir": "S2C",
+  "handler": "o",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "u8",
+   "u8"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "419": {
+  "id": 419,
+  "group": "k",
+  "field": "f16737t",
+  "dir": "S2C",
+  "handler": "t0",
+  "quiet": false,
+  "fields": [
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "420": {
+  "id": 420,
+  "group": "k",
+  "field": "f16738u",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": "CLEAR_PROJECTILE_TARGET (byte 0 + int -1; klien juga mereset variabel PROJECTILE_TARGET_ID/TYPE)",
+  "senders": [
+   {
+    "method": "K()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 246,
+    "writes": [
+     "i8",
+     "i32"
+    ]
+   }
+  ]
+ },
+ "421": {
+  "id": 421,
+  "group": "k",
+  "field": "f16739v",
+  "dir": "S2C",
+  "handler": "a2",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "f32",
+   "f32",
+   "f32",
+   "f32",
+   "i8",
+   "i32",
+   "i32"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "422": {
+  "id": 422,
+  "group": "k",
+  "field": "f16740w",
+  "dir": "S2C",
+  "handler": "z1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u8",
+   "i32",
+   "f32",
+   "bool",
+   "bool",
+   "f32"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "423": {
+  "id": 423,
+  "group": "k",
+  "field": "f16741x",
+  "dir": "S2C",
+  "handler": "c",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "i32",
+   "bool"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "424": {
+  "id": 424,
+  "group": "k",
+  "field": "f16742y",
+  "dir": "S2C",
+  "handler": "s0",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "500": {
+  "id": 500,
+  "group": "f",
+  "field": "f16625a",
+  "dir": "S2C",
+  "handler": "q3",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "i16",
+   "i64",
+   "i64",
+   "i32",
+   "i32"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "501": {
+  "id": 501,
+  "group": "f",
+  "field": "f16626b",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "C0(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 147,
+    "writes": [
+     "i8",
+     "i16"
+    ]
+   }
+  ]
+ },
+ "502": {
+  "id": 502,
+  "group": "f",
+  "field": "f16627c",
+  "dir": "S2C",
+  "handler": "m3",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i16",
+   "i64",
+   "i16",
+   "i16",
+   "i16",
+   "i16",
+   "i16",
+   "i16",
+   "i16",
+   "i16"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "503": {
+  "id": 503,
+  "group": "f",
+  "field": "f16628d",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "A0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 123,
+    "writes": [
+     "i8"
+    ]
+   }
+  ]
+ },
+ "504": {
+  "id": 504,
+  "group": "f",
+  "field": "f16629e",
+  "dir": "S2C",
+  "handler": "q1",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "505": {
+  "id": 505,
+  "group": "f",
+  "field": "f16630f",
+  "dir": "S2C",
+  "handler": "s1",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i16",
+   "u8"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "506": {
+  "id": 506,
+  "group": "f",
+  "field": "f16631g",
+  "dir": "S2C",
+  "handler": "r1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u8",
+   "bool",
+   "str",
+   "str",
+   "i32",
+   "u8",
+   "i32",
+   "i8",
+   "i8",
+   "i8",
+   "i8",
+   "bool",
+   "i8",
+   "i8",
+   "i8",
+   "i8"
+  ],
+  "notes": [
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "507": {
+  "id": 507,
+  "group": "f",
+  "field": "f16632h",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "o0(int i6, boolean z5)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 551,
+    "writes": [
+     "i8",
+     "bool"
+    ]
+   }
+  ]
+ },
+ "508": {
+  "id": 508,
+  "group": "f",
+  "field": "f16633i",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "509": {
+  "id": 509,
+  "group": "f",
+  "field": "f16634j",
+  "dir": "S2C",
+  "handler": "p1",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "510": {
+  "id": 510,
+  "group": "f",
+  "field": "f16635k",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "n0(int i6, int i7, boolean z5)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 541,
+    "writes": [
+     "i16",
+     "i32",
+     "bool"
+    ]
+   }
+  ]
+ },
+ "511": {
+  "id": 511,
+  "group": "f",
+  "field": "f16636l",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "P(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 319,
+    "writes": [
+     "i8"
+    ]
+   }
+  ]
+ },
+ "514": {
+  "id": 514,
+  "group": "f",
+  "field": "f16637m",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "515": {
+  "id": 515,
+  "group": "f",
+  "field": "f16638n",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "z(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 676,
+    "writes": [
+     "i8"
+    ]
+   }
+  ]
+ },
+ "518": {
+  "id": 518,
+  "group": "f",
+  "field": "f16639o",
+  "dir": "C2S",
+  "handler": "j3",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "i16",
+   "i64"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "519": {
+  "id": 519,
+  "group": "f",
+  "field": "f16640p",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "k0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 502,
+    "writes": [
+     "i16"
+    ]
+   }
+  ]
+ },
+ "520": {
+  "id": 520,
+  "group": "f",
+  "field": "f16641q",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "B(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 129,
+    "writes": [
+     "i16"
+    ]
+   }
+  ]
+ },
+ "521": {
+  "id": 521,
+  "group": "f",
+  "field": "f16642r",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "Q(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 325,
+    "writes": [
+     "i16"
+    ]
+   }
+  ]
+ },
+ "522": {
+  "id": 522,
+  "group": "f",
+  "field": "f16643s",
+  "dir": "S2C",
+  "handler": "h1",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i16",
+   "u16",
+   "bool"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "523": {
+  "id": 523,
+  "group": "f",
+  "field": "f16644t",
+  "dir": "S2C",
+  "handler": "g0",
+  "quiet": false,
+  "fields": [
+   "u8"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "525": {
+  "id": 525,
+  "group": "f",
+  "field": "f16645u",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "Y(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 376,
+    "writes": [
+     "i8",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "526": {
+  "id": 526,
+  "group": "f",
+  "field": "f16646v",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "X(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 370,
+    "writes": [
+     "i16",
+     "i16"
+    ]
+   }
+  ]
+ },
+ "527": {
+  "id": 527,
+  "group": "f",
+  "field": "f16647w",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "q0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 572,
+    "writes": [
+     "i16"
+    ]
+   }
+  ]
+ },
+ "528": {
+  "id": 528,
+  "group": "f",
+  "field": "f16648x",
+  "dir": "S2C",
+  "handler": "g3",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u16",
+   "u16"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "529": {
+  "id": 529,
+  "group": "f",
+  "field": "f16649y",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "l0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 516,
+    "writes": [
+     "i16"
+    ]
+   }
+  ]
+ },
+ "530": {
+  "id": 530,
+  "group": "f",
+  "field": "f16650z",
+  "dir": "S2C",
+  "handler": "i1",
+  "quiet": false,
+  "fields": [
+   "i16",
+   "u16",
+   "bool"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "531": {
+  "id": 531,
+  "group": "f",
+  "field": "A",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "C(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 141,
+    "writes": [
+     "i16"
+    ]
+   }
+  ]
+ },
+ "532": {
+  "id": 532,
+  "group": "f",
+  "field": "B",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "z0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 682,
+    "writes": [
+     "i8"
+    ]
+   }
+  ]
+ },
+ "533": {
+  "id": 533,
+  "group": "f",
+  "field": "C",
+  "dir": "S2C",
+  "handler": "k1",
+  "quiet": false,
+  "fields": [
+   "i16"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "534": {
+  "id": 534,
+  "group": "f",
+  "field": "D",
+  "dir": "S2C",
+  "handler": "i0",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "535": {
+  "id": 535,
+  "group": "f",
+  "field": "E",
+  "dir": "S2C",
+  "handler": "y3",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "str",
+   "str",
+   "str",
+   "i32",
+   "i64",
+   "u8",
+   "u8",
+   "bool",
+   "u16",
+   "u16",
+   "u16",
+   "u16",
+   "u16",
+   "i64"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "600": {
+  "id": 600,
+  "group": "h",
+  "field": "f16659a",
+  "dir": "S2C",
+  "handler": "e",
+  "quiet": false,
+  "fields": [
+   "i8",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "601": {
+  "id": 601,
+  "group": "h",
+  "field": "f16660b",
+  "dir": "S2C",
+  "handler": "s",
+  "quiet": true,
+  "fields": [
+   "i32",
+   "i32",
+   "i64",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "602": {
+  "id": 602,
+  "group": "h",
+  "field": "f16661c",
+  "dir": "S2C",
+  "handler": "w",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "603": {
+  "id": 603,
+  "group": "h",
+  "field": "f16662d",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "G(java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 189,
+    "writes": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "604": {
+  "id": 604,
+  "group": "h",
+  "field": "f16663e",
+  "dir": "S2C",
+  "handler": "g1",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "605": {
+  "id": 605,
+  "group": "h",
+  "field": "f16664f",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": "CHAT_MESSAGE (string, dipotong 100 karakter di klien)",
+  "senders": [
+   {
+    "method": "H(java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 205,
+    "writes": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "606": {
+  "id": 606,
+  "group": "h",
+  "field": "f16665g",
+  "dir": "S2C",
+  "handler": "a",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "i32",
+   "str",
+   "str",
+   "u8",
+   "i32"
+  ],
+  "notes": [
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "607": {
+  "id": 607,
+  "group": "h",
+  "field": "f16666h",
+  "dir": "S2C",
+  "handler": "b",
+  "quiet": false,
+  "fields": [
+   "i8",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "608": {
+  "id": 608,
+  "group": "h",
+  "field": "f16667i",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "w0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 642,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "609": {
+  "id": 609,
+  "group": "h",
+  "field": "f16668j",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "610": {
+  "id": 610,
+  "group": "h",
+  "field": "f16669k",
+  "dir": "S2C",
+  "handler": "f2",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "611": {
+  "id": 611,
+  "group": "h",
+  "field": "f16670l",
+  "dir": "S2C",
+  "handler": "g2",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i16",
+   "i64",
+   "u8",
+   "i16",
+   "i64",
+   "i64",
+   "u8",
+   "i16",
+   "i64",
+   "i64"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "612": {
+  "id": 612,
+  "group": "h",
+  "field": "f16671m",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "v()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 626,
+    "writes": []
+   }
+  ]
+ },
+ "613": {
+  "id": 613,
+  "group": "h",
+  "field": "f16672n",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "E()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 168,
+    "writes": []
+   }
+  ]
+ },
+ "614": {
+  "id": 614,
+  "group": "h",
+  "field": "f16673o",
+  "dir": "S2C",
+  "handler": "e2",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "615": {
+  "id": 615,
+  "group": "h",
+  "field": "f16674p",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "x0(int i6, int i7, boolean z5)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 656,
+    "writes": [
+     "i16",
+     "i32",
+     "bool"
+    ]
+   }
+  ]
+ },
+ "616": {
+  "id": 616,
+  "group": "h",
+  "field": "f16675q",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "y0(long j5, boolean z5)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 670,
+    "writes": [
+     "i64",
+     "bool"
+    ]
+   }
+  ]
+ },
+ "617": {
+  "id": 617,
+  "group": "h",
+  "field": "f16676r",
+  "dir": "S2C",
+  "handler": "h2",
+  "quiet": false,
+  "fields": [
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "618": {
+  "id": 618,
+  "group": "h",
+  "field": "f16677s",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "F(java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 179,
+    "writes": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "619": {
+  "id": 619,
+  "group": "h",
+  "field": "f16678t",
+  "dir": "S2C",
+  "handler": "v1",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "620": {
+  "id": 620,
+  "group": "h",
+  "field": "f16679u",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "a0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 388,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "621": {
+  "id": 621,
+  "group": "h",
+  "field": "f16680v",
+  "dir": "S2C",
+  "handler": "m0",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i32",
+   "u8",
+   "str",
+   "u16"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "622": {
+  "id": 622,
+  "group": "h",
+  "field": "f16681w",
+  "dir": "S2C",
+  "handler": "n0",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i32",
+   "u16"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "623": {
+  "id": 623,
+  "group": "h",
+  "field": "f16682x",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "b0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 402,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "624": {
+  "id": 624,
+  "group": "h",
+  "field": "f16683y",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "V()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 357,
+    "writes": []
+   }
+  ]
+ },
+ "625": {
+  "id": 625,
+  "group": "h",
+  "field": "f16684z",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "i0(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 480,
+    "writes": [
+     "i32",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "626": {
+  "id": 626,
+  "group": "h",
+  "field": "A",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "B0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 135,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "627": {
+  "id": 627,
+  "group": "h",
+  "field": "B",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "R(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 331,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "628": {
+  "id": 628,
+  "group": "h",
+  "field": "C",
+  "dir": "S2C",
+  "handler": "f1",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "bool"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "629": {
+  "id": 629,
+  "group": "h",
+  "field": "D",
+  "dir": "S2C",
+  "handler": "t1",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "u8",
+   "f32",
+   "f32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "630": {
+  "id": 630,
+  "group": "h",
+  "field": "E",
+  "dir": "S2C",
+  "handler": "o3",
+  "quiet": false,
+  "fields": [
+   "i16",
+   "i32",
+   "str",
+   "u16",
+   "i16",
+   "i32",
+   "str",
+   "i16",
+   "i32",
+   "str"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "631": {
+  "id": 631,
+  "group": "h",
+  "field": "F",
+  "dir": "S2C",
+  "handler": "n3",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "str",
+   "u16"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "632": {
+  "id": 632,
+  "group": "h",
+  "field": "G",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "b(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 395,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "633": {
+  "id": 633,
+  "group": "h",
+  "field": "H",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "l(java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 509,
+    "writes": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "634": {
+  "id": 634,
+  "group": "h",
+  "field": "I",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "D(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 154,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "635": {
+  "id": 635,
+  "group": "h",
+  "field": "J",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "O(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 312,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "636": {
+  "id": 636,
+  "group": "h",
+  "field": "K",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "e0(int i6, java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 421,
+    "writes": [
+     "i32",
+     "str"
+    ]
+   }
+  ]
+ },
+ "637": {
+  "id": 637,
+  "group": "h",
+  "field": "L",
+  "dir": "S2C",
+  "handler": "f",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "bool",
+   "str",
+   "str",
+   "u8",
+   "i32"
+  ],
+  "notes": [
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "638": {
+  "id": 638,
+  "group": "h",
+  "field": "M",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "c0(java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 408,
+    "writes": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "639": {
+  "id": 639,
+  "group": "h",
+  "field": "N",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "I(byte b6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 217,
+    "writes": [
+     "i8"
+    ]
+   }
+  ]
+ },
+ "640": {
+  "id": 640,
+  "group": "h",
+  "field": "O",
+  "dir": "S2C",
+  "handler": "s3",
+  "quiet": false,
+  "fields": [
+   "i16",
+   "i32",
+   "str"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "641": {
+  "id": 641,
+  "group": "h",
+  "field": "P",
+  "dir": "S2C",
+  "handler": "r3",
+  "quiet": false,
+  "fields": [
+   "i32",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "642": {
+  "id": 642,
+  "group": "h",
+  "field": "Q",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "h0(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 465,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "643": {
+  "id": 643,
+  "group": "h",
+  "field": "R",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "g0()",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 455,
+    "writes": []
+   }
+  ]
+ },
+ "700": {
+  "id": 700,
+  "group": "a",
+  "field": "f16574a",
+  "dir": "S2C",
+  "handler": "p0",
+  "quiet": false,
+  "fields": [
+   "i16",
+   "bool"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "701": {
+  "id": 701,
+  "group": "a",
+  "field": "f16575b",
+  "dir": "S2C",
+  "handler": "q0",
+  "quiet": true,
+  "fields": [
+   "u16",
+   "u8",
+   "u8",
+   "u8"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "702": {
+  "id": 702,
+  "group": "a",
+  "field": "f16576c",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "Z(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 382,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "800": {
+  "id": 800,
+  "group": "d",
+  "field": "f16603a",
+  "dir": "S2C",
+  "handler": "c0",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "bool"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "801": {
+  "id": 801,
+  "group": "d",
+  "field": "f16604b",
+  "dir": "S2C",
+  "handler": "n1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "802": {
+  "id": 802,
+  "group": "d",
+  "field": "f16605c",
+  "dir": "S2C",
+  "handler": "m1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "803": {
+  "id": 803,
+  "group": "d",
+  "field": "f16606d",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "L(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 268,
+    "writes": [
+     "i16",
+     "i16"
+    ]
+   },
+   {
+    "method": "M(int i6, int i7, int i8)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 288,
+    "writes": [
+     "i16",
+     "i16",
+     "i16"
+    ]
+   }
+  ]
+ },
+ "804": {
+  "id": 804,
+  "group": "d",
+  "field": "f16607e",
+  "dir": "S2C",
+  "handler": "e1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u8",
+   "u16",
+   "u8",
+   "i16",
+   "u8",
+   "i64"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "805": {
+  "id": 805,
+  "group": "d",
+  "field": "f16608f",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "w(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 635,
+    "writes": [
+     "i8",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "806": {
+  "id": 806,
+  "group": "d",
+  "field": "f16609g",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "x(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 649,
+    "writes": [
+     "i8"
+    ]
+   }
+  ]
+ },
+ "807": {
+  "id": 807,
+  "group": "d",
+  "field": "f16610h",
+  "dir": "S2C",
+  "handler": "g",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "u8",
+   "i32",
+   "u16",
+   "u16"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "808": {
+  "id": 808,
+  "group": "d",
+  "field": "f16611i",
+  "dir": "S2C",
+  "handler": "u0",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "809": {
+  "id": 809,
+  "group": "d",
+  "field": "f16612j",
+  "dir": "S2C",
+  "handler": "h0",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "810": {
+  "id": 810,
+  "group": "d",
+  "field": "f16613k",
+  "dir": "S2C",
+  "handler": "m",
+  "quiet": false,
+  "fields": [
+   "u8"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "811": {
+  "id": 811,
+  "group": "d",
+  "field": "f16614l",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "U(com.bitgate.curseofaros.c0 c0Var, com.bitgate.curseofaros.h0 h0Var)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 350,
+    "writes": [
+     "i16",
+     "i8"
+    ]
+   }
+  ]
+ },
+ "812": {
+  "id": 812,
+  "group": "d",
+  "field": "f16615m",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "u0(int i6, int i7)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 620,
+    "writes": [
+     "i8",
+     "i32"
+    ]
+   }
+  ]
+ },
+ "813": {
+  "id": 813,
+  "group": "d",
+  "field": "f16616n",
+  "dir": "S2C",
+  "handler": "v3",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16"
+  ],
+  "notes": [
+   "contains loop"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "814": {
+  "id": 814,
+  "group": "d",
+  "field": "f16617o",
+  "dir": "S2C",
+  "handler": "w3",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16"
+  ],
+  "notes": [
+   "contains loop"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "815": {
+  "id": 815,
+  "group": "d",
+  "field": "f16618p",
+  "dir": "S2C",
+  "handler": "z0",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "i32"
+  ],
+  "notes": [
+   "contains loop"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "816": {
+  "id": 816,
+  "group": "d",
+  "field": "f16619q",
+  "dir": "S2C",
+  "handler": "l1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "str"
+  ],
+  "notes": [
+   "contains loop",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "817": {
+  "id": 817,
+  "group": "d",
+  "field": "f16620r",
+  "dir": "S2C",
+  "handler": "k3",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u16",
+   "u8",
+   "str",
+   "i32",
+   "u16",
+   "i32",
+   "i32",
+   "i32",
+   "i32",
+   "i32",
+   "i32",
+   "i32"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "818": {
+  "id": 818,
+  "group": "d",
+  "field": "f16621s",
+  "dir": "S2C",
+  "handler": "r",
+  "quiet": true,
+  "fields": [
+   "i32",
+   "u8",
+   "i32",
+   "f32",
+   "f32",
+   "i32",
+   "i32",
+   "u8",
+   "i32",
+   "u16",
+   "u8",
+   "f32",
+   "i32",
+   "f32",
+   "f32",
+   "u8",
+   "i32",
+   "u16",
+   "u8",
+   "f32"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "900": {
+  "id": 900,
+  "group": "j",
+  "field": "f16692a",
+  "dir": "S2C",
+  "handler": "u2",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "f32",
+   "f32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "901": {
+  "id": 901,
+  "group": "j",
+  "field": "f16693b",
+  "dir": "S2C",
+  "handler": "y2",
+  "quiet": false,
+  "fields": [
+   "f32",
+   "f32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "902": {
+  "id": 902,
+  "group": "j",
+  "field": "f16694c",
+  "dir": "S2C",
+  "handler": "l2",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "f32",
+   "f32",
+   "f32",
+   "f32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "903": {
+  "id": 903,
+  "group": "j",
+  "field": "f16695d",
+  "dir": "S2C",
+  "handler": "w2",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "904": {
+  "id": 904,
+  "group": "j",
+  "field": "f16696e",
+  "dir": "S2C",
+  "handler": "j2",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "str",
+   "u8",
+   "u8",
+   "i8",
+   "i16",
+   "i32",
+   "bool",
+   "f32",
+   "f64",
+   "i64",
+   "str"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "905": {
+  "id": 905,
+  "group": "j",
+  "field": "f16697f",
+  "dir": "S2C",
+  "handler": "m2",
+  "quiet": false,
+  "fields": [
+   "i32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "906": {
+  "id": 906,
+  "group": "j",
+  "field": "f16698g",
+  "dir": "S2C",
+  "handler": "d3",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "907": {
+  "id": 907,
+  "group": "j",
+  "field": "f16699h",
+  "dir": "S2C",
+  "handler": "i",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u16",
+   "u8",
+   "f32",
+   "f32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "908": {
+  "id": 908,
+  "group": "j",
+  "field": "f16700i",
+  "dir": "S2C",
+  "handler": "s2",
+  "quiet": false,
+  "fields": [
+   "i32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "909": {
+  "id": 909,
+  "group": "j",
+  "field": "f16701j",
+  "dir": "S2C",
+  "handler": "k2",
+  "quiet": false,
+  "fields": [
+   "str",
+   "u8",
+   "u8",
+   "i32",
+   "i64",
+   "f32",
+   "f64",
+   "str"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "920": {
+  "id": 920,
+  "group": "j",
+  "field": "f16702k",
+  "dir": "S2C",
+  "handler": "z2",
+  "quiet": false,
+  "fields": [
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "921": {
+  "id": 921,
+  "group": "j",
+  "field": "f16703l",
+  "dir": "S2C",
+  "handler": "i2",
+  "quiet": false,
+  "fields": null,
+  "notes": [
+   "no n(ByteBuf) found"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "930": {
+  "id": 930,
+  "group": "j",
+  "field": "f16704m",
+  "dir": "S2C",
+  "handler": "p2",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "i32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "931": {
+  "id": 931,
+  "group": "j",
+  "field": "f16705n",
+  "dir": "S2C",
+  "handler": "n2",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "932": {
+  "id": 932,
+  "group": "j",
+  "field": "f16706o",
+  "dir": "S2C",
+  "handler": "q2",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "933": {
+  "id": 933,
+  "group": "j",
+  "field": "f16707p",
+  "dir": "S2C",
+  "handler": "a1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u8",
+   "u16",
+   "u8",
+   "i16",
+   "u8",
+   "i64"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "934": {
+  "id": 934,
+  "group": "j",
+  "field": "f16708q",
+  "dir": "S2C",
+  "handler": "b1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u16",
+   "u16"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "935": {
+  "id": 935,
+  "group": "j",
+  "field": "f16709r",
+  "dir": "S2C",
+  "handler": "c1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u16"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "936": {
+  "id": 936,
+  "group": "j",
+  "field": "f16710s",
+  "dir": "S2C",
+  "handler": "d1",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "u8",
+   "i32",
+   "i32",
+   "i32"
+  ],
+  "notes": [
+   "contains conditional"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "940": {
+  "id": 940,
+  "group": "j",
+  "field": "f16711t",
+  "dir": "S2C",
+  "handler": "a3",
+  "quiet": false,
+  "fields": [
+   "str"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "941": {
+  "id": 941,
+  "group": "j",
+  "field": "f16712u",
+  "dir": "S2C",
+  "handler": "x2",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "942": {
+  "id": 942,
+  "group": "j",
+  "field": "f16713v",
+  "dir": "S2C",
+  "handler": "r2",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "943": {
+  "id": 943,
+  "group": "j",
+  "field": "f16714w",
+  "dir": "S2C",
+  "handler": "b3",
+  "quiet": false,
+  "fields": [
+   "u8"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "944": {
+  "id": 944,
+  "group": "j",
+  "field": "f16715x",
+  "dir": "S2C",
+  "handler": "e3",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "945": {
+  "id": 945,
+  "group": "j",
+  "field": "f16716y",
+  "dir": "S2C",
+  "handler": "o2",
+  "quiet": false,
+  "fields": [
+   "f32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "946": {
+  "id": 946,
+  "group": "j",
+  "field": "f16717z",
+  "dir": "S2C",
+  "handler": "c3",
+  "quiet": false,
+  "fields": [
+   "bool"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "947": {
+  "id": 947,
+  "group": "j",
+  "field": "A",
+  "dir": "S2C",
+  "handler": "k0",
+  "quiet": false,
+  "fields": [
+   "u8"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "950": {
+  "id": 950,
+  "group": "j",
+  "field": "B",
+  "dir": "S2C",
+  "handler": "t2",
+  "quiet": false,
+  "fields": [
+   "str",
+   "i32",
+   "u8",
+   "u16",
+   "u8",
+   "u16"
+  ],
+  "notes": [
+   "contains loop",
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "951": {
+  "id": 951,
+  "group": "j",
+  "field": "C",
+  "dir": "S2C",
+  "handler": "l3",
+  "quiet": false,
+  "fields": [
+   "str",
+   "str",
+   "u8",
+   "u16",
+   "u8",
+   "u8",
+   "u8",
+   "u8",
+   "u16",
+   "i64"
+  ],
+  "notes": [
+   "contains loop",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "952": {
+  "id": 952,
+  "group": "j",
+  "field": "D",
+  "dir": "S2C",
+  "handler": "x",
+  "quiet": false,
+  "fields": [
+   "str",
+   "f32"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "953": {
+  "id": 953,
+  "group": "j",
+  "field": "E",
+  "dir": "S2C",
+  "handler": "j",
+  "quiet": false,
+  "fields": [
+   "f32",
+   "f32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "956": {
+  "id": 956,
+  "group": "j",
+  "field": "F",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "i(int i6)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 473,
+    "writes": [
+     "i32"
+    ]
+   }
+  ]
+ },
+ "957": {
+  "id": 957,
+  "group": "j",
+  "field": "G",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "j(java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 487,
+    "writes": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "958": {
+  "id": 958,
+  "group": "j",
+  "field": "H",
+  "dir": "S2C",
+  "handler": "v2",
+  "quiet": false,
+  "fields": [
+   "u8"
+  ],
+  "notes": [
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "959": {
+  "id": 959,
+  "group": "j",
+  "field": "I",
+  "dir": "S2C",
+  "handler": "v0",
+  "quiet": false,
+  "fields": [],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "960": {
+  "id": 960,
+  "group": "j",
+  "field": "J",
+  "dir": "S2C",
+  "handler": "z",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "bool"
+  ],
+  "notes": [
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "961": {
+  "id": 961,
+  "group": "j",
+  "field": "K",
+  "dir": "S2C",
+  "handler": "y",
+  "quiet": false,
+  "fields": [
+   "u16",
+   "u16",
+   "bool"
+  ],
+  "notes": [
+   "contains conditional",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "962": {
+  "id": 962,
+  "group": "j",
+  "field": "L",
+  "dir": "S2C",
+  "handler": "p3",
+  "quiet": false,
+  "fields": [
+   "u8",
+   "str",
+   "u8"
+  ],
+  "notes": [
+   "contains loop",
+   "delegates parsing to another method"
+  ],
+  "hint": null,
+  "senders": []
+ },
+ "9000": {
+  "id": 9000,
+  "group": "e",
+  "field": "f16622a",
+  "dir": "S2C",
+  "handler": "v",
+  "quiet": false,
+  "fields": [
+   "f32",
+   "f32",
+   "f32",
+   "f32",
+   "f32",
+   "i32"
+  ],
+  "notes": [],
+  "hint": null,
+  "senders": []
+ },
+ "9001": {
+  "id": 9001,
+  "group": "e",
+  "field": "f16623b",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": [
+   {
+    "method": "N(java.lang.String str)",
+    "file": "com/bitgate/curseofaros/net/g.java",
+    "line": 298,
+    "writes": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "9002": {
+  "id": 9002,
+  "group": "e",
+  "field": "f16624c",
+  "dir": "C2S",
+  "handler": null,
+  "quiet": false,
+  "fields": null,
+  "notes": [],
+  "hint": null,
+  "senders": []
+ }
+}

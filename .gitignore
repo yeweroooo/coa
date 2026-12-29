@@ -1,0 +1,21 @@
+# Runtime captures/logs (large, may contain session data)
+cheat/mitm_session.jsonl
+cheat/mitm_proxy.log
+cheat/*.log
+cheat/*.jsonl
+extract/*.jsonl
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# APK and decompilation artifacts
+*.apk
+*.idsig
+curse of aros.apk
+extract/apk/
+extract/decompiled/
+
+# Companion build output and local signing key
+companion/build/
+companion/keystore.jks
